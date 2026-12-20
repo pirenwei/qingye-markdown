@@ -4,7 +4,9 @@
 
 打开一份笔记、报告或 AI 生成的 `.md` 文件，直接编辑排版后的正文。选中文字就能换字体、调字号、加粗、改颜色或标重点。按 **⌘S** 保存到原文件。
 
-[下载 Mac 通用版 0.1.0](https://github.com/pirenwei/qingye-markdown/releases/download/v0.1.0/Qingye-0.1.0-macOS-universal.zip) · [发行说明与校验值](https://github.com/pirenwei/qingye-markdown/releases/tag/v0.1.0) · [使用指南](docs/guide.md) · [本地构建](docs/build.md)
+[GitHub 下载 Mac 通用版 0.1.0](https://github.com/pirenwei/qingye-markdown/releases/download/v0.1.0/Qingye-0.1.0-macOS-universal.zip) · [Gitee 下载同一安装包](https://gitee.com/pirenwei/qingye-markdown/releases/download/v0.1.0/Qingye-0.1.0-macOS-universal.zip)
+
+[GitHub 发行页](https://github.com/pirenwei/qingye-markdown/releases/tag/v0.1.0) · [Gitee 发行页](https://gitee.com/pirenwei/qingye-markdown/releases/tag/v0.1.0) · [使用指南](docs/guide.md) · [本地构建与校验](docs/build.md)
 
 ![轻页浅色界面，左侧是文档大纲，右侧是可以直接编辑的正文](docs/light.png)
 
